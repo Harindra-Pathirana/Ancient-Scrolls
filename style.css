@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #fdf6e3;
+  color: #3b2f2f;
+  line-height: 1.6;
+}
+
+.scroll-card {
+  max-width: 700px;
+  margin: 11px;
+}
+
+.scroll-card h1 {
+  color: #8b4513;
+  margin-bottom: 20px;
+}
+
+.scroll-card img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 6px;
+  margin: 15px 0 25px;
+}
+
+.scroll-card h2 {
+  color: #6b4226;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+.scroll-card p {
+  font-size: 16px;
+}
